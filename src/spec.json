@@ -1,0 +1,256 @@
+{
+  "title": "Monitoraggio pratiche dello sportello",
+  "description": "Consulta le richieste ricevute, verifica lo stato di avanzamento e tieni sotto controllo le scadenze.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "richieste",
+      "title": "Richieste allo sportello",
+      "description": "Elenco delle pratiche con stato e scadenza.",
+      "metrics": [
+        {
+          "label": "Pratiche aperte",
+          "value": "12"
+        },
+        {
+          "label": "In verifica",
+          "value": "5"
+        },
+        {
+          "label": "In attesa",
+          "value": "4"
+        },
+        {
+          "label": "Completate",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Richiedente",
+        "Servizio",
+        "Stato",
+        "Scadenza"
+      ],
+      "rows": [
+        [
+          "SP-0191",
+          "Lumo Vela",
+          "Residenza",
+          "In verifica",
+          "18/06/2026"
+        ],
+        [
+          "SP-0192",
+          "Nubi Teral",
+          "Certificazioni",
+          "Ricevuta",
+          "19/06/2026"
+        ],
+        [
+          "SP-0193",
+          "Mira Solen",
+          "Tributi",
+          "In attesa",
+          "20/06/2026"
+        ],
+        [
+          "SP-0194",
+          "Vela Orin",
+          "Residenza",
+          "Completata",
+          "20/06/2026"
+        ],
+        [
+          "SP-0195",
+          "Tavi Lumo",
+          "Servizi scolastici",
+          "In verifica",
+          "21/06/2026"
+        ],
+        [
+          "SP-0196",
+          "Neri Vanu",
+          "Certificazioni",
+          "Ricevuta",
+          "22/06/2026"
+        ],
+        [
+          "SP-0197",
+          "Soli Nubi",
+          "Tributi",
+          "In attesa",
+          "23/06/2026"
+        ],
+        [
+          "SP-0198",
+          "Orin Tavi",
+          "Servizi scolastici",
+          "Completata",
+          "24/06/2026"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Richiedente",
+        "Servizio",
+        "Stato",
+        "Scadenza"
+      ]
+    },
+    {
+      "id": "in-lavorazione",
+      "title": "Pratiche in lavorazione",
+      "description": "Richieste attualmente in verifica o in attesa di un passaggio successivo.",
+      "metrics": [
+        {
+          "label": "In verifica",
+          "value": "5"
+        },
+        {
+          "label": "In attesa",
+          "value": "4"
+        },
+        {
+          "label": "Scadenza entro 7 giorni",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio",
+        "Stato",
+        "Ultimo aggiornamento",
+        "Scadenza"
+      ],
+      "rows": [
+        [
+          "SP-0191",
+          "Residenza",
+          "In verifica",
+          "12/06/2026",
+          "18/06/2026"
+        ],
+        [
+          "SP-0193",
+          "Tributi",
+          "In attesa",
+          "12/06/2026",
+          "20/06/2026"
+        ],
+        [
+          "SP-0195",
+          "Servizi scolastici",
+          "In verifica",
+          "11/06/2026",
+          "21/06/2026"
+        ],
+        [
+          "SP-0197",
+          "Tributi",
+          "In attesa",
+          "11/06/2026",
+          "23/06/2026"
+        ],
+        [
+          "SP-0201",
+          "Residenza",
+          "In verifica",
+          "10/06/2026",
+          "25/06/2026"
+        ],
+        [
+          "SP-0203",
+          "Certificazioni",
+          "In attesa",
+          "10/06/2026",
+          "26/06/2026"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio",
+        "Stato",
+        "Ultimo aggiornamento",
+        "Scadenza"
+      ]
+    },
+    {
+      "id": "pratiche-concluse",
+      "title": "Pratiche concluse",
+      "description": "Richieste completate di recente, con esito registrato.",
+      "metrics": [
+        {
+          "label": "Completate",
+          "value": "3"
+        },
+        {
+          "label": "Concluse questa settimana",
+          "value": "3"
+        },
+        {
+          "label": "Servizi coinvolti",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Richiedente",
+        "Servizio",
+        "Esito",
+        "Data conclusione"
+      ],
+      "rows": [
+        [
+          "SP-0194",
+          "Vela Orin",
+          "Residenza",
+          "Accolta",
+          "12/06/2026"
+        ],
+        [
+          "SP-0198",
+          "Orin Tavi",
+          "Servizi scolastici",
+          "Accolta",
+          "12/06/2026"
+        ],
+        [
+          "SP-0200",
+          "Lumo Neri",
+          "Certificazioni",
+          "Accolta",
+          "11/06/2026"
+        ],
+        [
+          "SP-0187",
+          "Mira Teral",
+          "Tributi",
+          "Accolta",
+          "10/06/2026"
+        ],
+        [
+          "SP-0189",
+          "Soli Vanu",
+          "Residenza",
+          "Accolta",
+          "09/06/2026"
+        ],
+        [
+          "SP-0190",
+          "Nubi Orin",
+          "Certificazioni",
+          "Accolta",
+          "08/06/2026"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Richiedente",
+        "Servizio",
+        "Esito",
+        "Data conclusione"
+      ]
+    }
+  ]
+}
